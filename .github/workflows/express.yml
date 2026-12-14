@@ -12,7 +12,7 @@ jobs:
         steps: 
             - name: pull latest code
               run : |
-                cd /home/vipul/Testing-repo
+                cd /home/vipul/Testing-Repo
                 git pull origin main
 
             - name: Install dependencies
