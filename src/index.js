@@ -5,7 +5,7 @@ const app = express();
 app.get("/", (req, res) => {
   return res
     .status(200)
-    .json({ status: "healthy", message: "express application is running!" });
+    .json({ status: "healthy", message: "express application is running without CI-CD Pipeline!" });
 });
 
 app.listen(3000, () => {
