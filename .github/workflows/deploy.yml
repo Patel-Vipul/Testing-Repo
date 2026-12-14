@@ -1,0 +1,14 @@
+name: Deploy Express App
+
+on:
+    push:
+        branches:
+            - main
+
+jobs: 
+    deploy:
+        runs-on: self-hosted
+
+        steps:
+            - name : Test Runner
+              run: echo "Hello from Ubuntu self-hosted runner!"
